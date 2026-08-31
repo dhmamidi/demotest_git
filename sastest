@@ -1,0 +1,3 @@
+data ee;
+set sashelp.cars;
+run;
